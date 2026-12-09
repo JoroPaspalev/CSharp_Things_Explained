@@ -1,4 +1,4 @@
-using AddSingleton_Transient_Scoped.Models;
+п»їusing AddSingleton_Transient_Scoped.Models;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
@@ -21,8 +21,8 @@ namespace AddSingleton_Transient_Scoped
         {
             services.AddControllersWithViews();
 
-            //Какво казва това регистриране(обвързване) на интерфейса IEmployeeRepository с класа MockEmployeeRepository -> Когато някой (Controller примерно или View) ти поиска в ctor-а си интерфейса IEmployeeRepository ти му дай всето това класа MockEmployeeRepository.
-            //Ако регистрирам AddSingleton<IEmployeeRepository, MockEmployeeRepository>(); където извикам в ctor-a IEmployeeRepository, ще ми се прави инстанция на MockEmployeeRepository. Ако регистрирам AddSingleton<IEmployeeRepository, JoroRepository>(); където извикам в ctor-a IEmployeeRepository, ще ми се прави инстанция на JoroRepository т.е. мога да направя няколко класа които да наследяват IEmployeeRepository и тук само да ги сменям
+            //РљР°РєРІРѕ РєР°Р·РІР° С‚РѕРІР° СЂРµРіРёСЃС‚СЂРёСЂР°РЅРµ(РѕР±РІСЉСЂР·РІР°РЅРµ) РЅР° РёРЅС‚РµСЂС„РµР№СЃР° IEmployeeRepository СЃ РєР»Р°СЃР° MockEmployeeRepository -> РљРѕРіР°С‚Рѕ РЅСЏРєРѕР№ (Controller РїСЂРёРјРµСЂРЅРѕ РёР»Рё View) С‚Рё РїРѕРёСЃРєР° РІ ctor-Р° СЃРё РёРЅС‚РµСЂС„РµР№СЃР° IEmployeeRepository С‚Рё РјСѓ РґР°Р№ РІСЃРµС‚Рѕ С‚РѕРІР° РєР»Р°СЃР° MockEmployeeRepository.
+            //РђРєРѕ СЂРµРіРёСЃС‚СЂРёСЂР°Рј AddSingleton<IEmployeeRepository, MockEmployeeRepository>(); РєСЉРґРµС‚Рѕ РёР·РІРёРєР°Рј РІ ctor-a IEmployeeRepository, С‰Рµ РјРё СЃРµ РїСЂР°РІРё РёРЅСЃС‚Р°РЅС†РёСЏ РЅР° MockEmployeeRepository. РђРєРѕ СЂРµРіРёСЃС‚СЂРёСЂР°Рј AddSingleton<IEmployeeRepository, JoroRepository>(); РєСЉРґРµС‚Рѕ РёР·РІРёРєР°Рј РІ ctor-a IEmployeeRepository, С‰Рµ РјРё СЃРµ РїСЂР°РІРё РёРЅСЃС‚Р°РЅС†РёСЏ РЅР° JoroRepository С‚.Рµ. РјРѕРіР° РґР° РЅР°РїСЂР°РІСЏ РЅСЏРєРѕР»РєРѕ РєР»Р°СЃР° РєРѕРёС‚Рѕ РґР° РЅР°СЃР»РµРґСЏРІР°С‚ IEmployeeRepository Рё С‚СѓРє СЃР°РјРѕ РґР° РіРё СЃРјРµРЅСЏРј
             services.AddSingleton<IEmployeeRepository, MockEmployeeRepository>();
         }
 

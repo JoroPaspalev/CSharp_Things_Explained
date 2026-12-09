@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Hosting;
+п»їusing Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
 using N_plus_One_Problem_In_EFCore.Data;
@@ -18,11 +18,11 @@ namespace N_plus_One_Problem_In_EFCore
         {
             using (var db = new ApplicationDbContext())
             {
-                db.Database.Migrate();//това е все едно съм извикал update-database
-                await new Seeder().SeedAsync(db);//Сийдвам малко данни за теста
-                DbSet<Owner> ownersAsDBSet = db.Owners;// Това не ми прави заявка към DB
-                List<Owner> owners = ownersAsDBSet.ToList();// Чак когато извикам .ToList() тогава се праща 1бр. заявка към DB
-                // и понеже колекцията Cats в Owner е празна ще трябва да я заредим отделно с още една заявка
+                db.Database.Migrate();//С‚РѕРІР° Рµ РІСЃРµ РµРґРЅРѕ СЃСЉРј РёР·РІРёРєР°Р» update-database
+                await new Seeder().SeedAsync(db);//РЎРёР№РґРІР°Рј РјР°Р»РєРѕ РґР°РЅРЅРё Р·Р° С‚РµСЃС‚Р°
+                DbSet<Owner> ownersAsDBSet = db.Owners;// РўРѕРІР° РЅРµ РјРё РїСЂР°РІРё Р·Р°СЏРІРєР° РєСЉРј DB
+                List<Owner> owners = ownersAsDBSet.ToList();// Р§Р°Рє РєРѕРіР°С‚Рѕ РёР·РІРёРєР°Рј .ToList() С‚РѕРіР°РІР° СЃРµ РїСЂР°С‰Р° 1Р±СЂ. Р·Р°СЏРІРєР° РєСЉРј DB
+                // Рё РїРѕРЅРµР¶Рµ РєРѕР»РµРєС†РёСЏС‚Р° Cats РІ Owner Рµ РїСЂР°Р·РЅР° С‰Рµ С‚СЂСЏР±РІР° РґР° СЏ Р·Р°СЂРµРґРёРј РѕС‚РґРµР»РЅРѕ СЃ РѕС‰Рµ РµРґРЅР° Р·Р°СЏРІРєР°
                 foreach (var owner in owners)
                 {
                     owner.Cats = db.Cats.Where(c => c.OwnerId == owner.Id).ToList();
@@ -30,13 +30,13 @@ namespace N_plus_One_Problem_In_EFCore
             }
 
 
-            //Та да си дойдем на думата - какво е N + 1 Problem
+            //РўР° РґР° СЃРё РґРѕР№РґРµРј РЅР° РґСѓРјР°С‚Р° - РєР°РєРІРѕ Рµ N + 1 Problem
             using (var db = new ApplicationDbContext())
             {
                 //N + 1 Problem
-                List<Owner> owners = db.Owners.ToList();//С първата заявка вземаме всички Owners
+                List<Owner> owners = db.Owners.ToList();//РЎ РїСЉСЂРІР°С‚Р° Р·Р°СЏРІРєР° РІР·РµРјР°РјРµ РІСЃРёС‡РєРё Owners
 
-                // и понеже колекцията Cats в Owner е празна ще трябва да я заредим отделно с още една заявка за всеки owner, което прави още N на брой заявки, колкото е броя на owners. Затова е N + 1 problem, защото се изпращат 10бр заявки (ако са 10 на брой собствениците) + 1 заявка която първо извлича всички owners
+                // Рё РїРѕРЅРµР¶Рµ РєРѕР»РµРєС†РёСЏС‚Р° Cats РІ Owner Рµ РїСЂР°Р·РЅР° С‰Рµ С‚СЂСЏР±РІР° РґР° СЏ Р·Р°СЂРµРґРёРј РѕС‚РґРµР»РЅРѕ СЃ РѕС‰Рµ РµРґРЅР° Р·Р°СЏРІРєР° Р·Р° РІСЃРµРєРё owner, РєРѕРµС‚Рѕ РїСЂР°РІРё РѕС‰Рµ N РЅР° Р±СЂРѕР№ Р·Р°СЏРІРєРё, РєРѕР»РєРѕС‚Рѕ Рµ Р±СЂРѕСЏ РЅР° owners. Р—Р°С‚РѕРІР° Рµ N + 1 problem, Р·Р°С‰РѕС‚Рѕ СЃРµ РёР·РїСЂР°С‰Р°С‚ 10Р±СЂ Р·Р°СЏРІРєРё (Р°РєРѕ СЃР° 10 РЅР° Р±СЂРѕР№ СЃРѕР±СЃС‚РІРµРЅРёС†РёС‚Рµ) + 1 Р·Р°СЏРІРєР° РєРѕСЏС‚Рѕ РїСЉСЂРІРѕ РёР·РІР»РёС‡Р° РІСЃРёС‡РєРё owners
                 foreach (var owner in owners)
                 {
                     owner.Cats = db.Cats.Where(c => c.OwnerId == owner.Id).ToList();
