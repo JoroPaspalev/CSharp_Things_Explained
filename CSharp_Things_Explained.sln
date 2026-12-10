@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.30225.117
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Autos_vs_Locals_in_VisualStudio", "Autos_vs_Locals_in_VisualStudio\Autos_vs_Locals_in_VisualStudio.csproj", "{9B11B3FC-FE9E-4DA9-B8E2-7E18D690A246}"
 EndProject
@@ -121,9 +121,9 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "N_plus_One_Problem_In_EFCor
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data Structures", "Data Structures", "{A64038F6-375D-4CCD-9B97-B98D1F3E61C1}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Problem01.List", "..\..\..\Desktop\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\Problem01.List\Problem01.List.csproj", "{7F1EE52E-1910-484D-8CF4-5930D2E53B03}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Problem01.List", "..\..\Desktop\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\Problem01.List\Problem01.List.csproj", "{7F1EE52E-1910-484D-8CF4-5930D2E53B03}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Problem01.List.Tests", "..\..\..\Desktop\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\Problem01.List.Tests\Problem01.List.Tests.csproj", "{8D8D935E-A6F6-470D-9DC2-6B33344C06AC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Problem01.List.Tests", "..\..\Desktop\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\02. Data-Structures-Linear-Data-Structures-Lab-Skeleton\Problem01.List.Tests\Problem01.List.Tests.csproj", "{8D8D935E-A6F6-470D-9DC2-6B33344C06AC}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Yield", "Yield\Yield.csproj", "{5C9057E1-4E4A-4AFE-A938-E987DF3EFA87}"
 EndProject
@@ -134,6 +134,10 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Library", "Library\Library.csproj", "{455792CD-B126-4558-9655-B22804FCA19E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delegates", "Delegates\Delegates.csproj", "{4A7AE046-DAB6-4202-9B5C-CA0FFC986DF4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Builder Design Pattern", "Builder Design Pattern", "{533C796B-C1BE-4D83-9C06-16A234B64D84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuilderDesignPattern", "BuilderDesignPattern\BuilderDesignPattern.csproj", "{959083F3-0CE9-46C0-B6B6-0781C080835F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -305,6 +309,10 @@ Global
 		{4A7AE046-DAB6-4202-9B5C-CA0FFC986DF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4A7AE046-DAB6-4202-9B5C-CA0FFC986DF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4A7AE046-DAB6-4202-9B5C-CA0FFC986DF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -355,6 +363,8 @@ Global
 		{7CD11BCF-908B-4A59-9578-18FC9408C8B7} = {0D054C29-9E9F-4EF4-A8F0-75907C4536C8}
 		{455792CD-B126-4558-9655-B22804FCA19E} = {0D054C29-9E9F-4EF4-A8F0-75907C4536C8}
 		{4A7AE046-DAB6-4202-9B5C-CA0FFC986DF4} = {57EC1E5A-5DB0-4684-B2AB-024548DB19F7}
+		{533C796B-C1BE-4D83-9C06-16A234B64D84} = {A20E04A3-C6BA-4ACB-8FEC-A0AB44056504}
+		{959083F3-0CE9-46C0-B6B6-0781C080835F} = {533C796B-C1BE-4D83-9C06-16A234B64D84}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {B0667B87-8125-4682-A191-617BCFF4CE27}
