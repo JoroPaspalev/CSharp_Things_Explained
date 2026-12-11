@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "1SoftwareServerAsBackgroundService": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.10.12224.181 stable
+VisualStudioVersion = 18.10.12224.181
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Autos_vs_Locals_in_VisualStudio", "Autos_vs_Locals_in_VisualStudio\Autos_vs_Locals_in_VisualStudio.csproj", "{9B11B3FC-FE9E-4DA9-B8E2-7E18D690A246}"
 EndProject
@@ -138,6 +138,10 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Builder Design Pattern", "Builder Design Pattern", "{533C796B-C1BE-4D83-9C06-16A234B64D84}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuilderDesignPattern", "BuilderDesignPattern\BuilderDesignPattern.csproj", "{959083F3-0CE9-46C0-B6B6-0781C080835F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftwareServerAsBackgroundService", "SoftwareServerAsBackgroundService\SoftwareServerAsBackgroundService.csproj", "{4A85C861-3C4F-D191-9103-BCD934719932}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SofwareServer", "SofwareServer\SofwareServer\SofwareServer.csproj", "{1E48A916-7E4B-7897-458F-CAA0BEDA091B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -313,6 +317,14 @@ Global
 		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{959083F3-0CE9-46C0-B6B6-0781C080835F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A85C861-3C4F-D191-9103-BCD934719932}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A85C861-3C4F-D191-9103-BCD934719932}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A85C861-3C4F-D191-9103-BCD934719932}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A85C861-3C4F-D191-9103-BCD934719932}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
