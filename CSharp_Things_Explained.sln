@@ -143,6 +143,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftwareServerAsBackgroundS
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SofwareServer", "SofwareServer\SofwareServer\SofwareServer.csproj", "{1E48A916-7E4B-7897-458F-CAA0BEDA091B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayPool", "ArrayPool\ArrayPool.csproj", "{05D530B6-280D-4D02-A2D9-868CF4CFB2C0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -325,6 +327,10 @@ Global
 		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1E48A916-7E4B-7897-458F-CAA0BEDA091B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05D530B6-280D-4D02-A2D9-868CF4CFB2C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05D530B6-280D-4D02-A2D9-868CF4CFB2C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05D530B6-280D-4D02-A2D9-868CF4CFB2C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05D530B6-280D-4D02-A2D9-868CF4CFB2C0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
